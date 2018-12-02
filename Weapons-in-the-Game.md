@@ -1,5 +1,5 @@
-# Player Weapons
+### Player Weapons
 ----
 
-# Enemy Weapons
+### Enemy Weapons
 ----
