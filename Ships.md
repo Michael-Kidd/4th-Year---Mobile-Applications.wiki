@@ -44,6 +44,7 @@ They can more faster than the ships in the first level and also take more damage
 ![](https://raw.githubusercontent.com/Michael-Kidd/4th-Year---Mobile-Applications/master/Documentation/images/Level2Ships/ship3.PNG)
 
 #### Level 2 Boss
+Defeating the boss from level 2 will allow the player to access the final level.
 
 ![](https://raw.githubusercontent.com/Michael-Kidd/4th-Year---Mobile-Applications/master/Documentation/images/Level2Ships/boss2.PNG)
 
