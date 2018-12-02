@@ -14,3 +14,8 @@ The main menu in the game is the first game that the player sees. It has 4 optio
 The audio menu gives the player the option to higher or lower the volume of the in game effects and the music level in the video game. The master volume controls the overall audio level.
 
 ![](https://raw.githubusercontent.com/Michael-Kidd/4th-Year---Mobile-Applications/master/Documentation/images/Images%20for%20wiki/audioMenu.PNG)
+
+## Transition Menu
+----
+
+The transition screen is shown between each level, that allows the player to unlock new weapons or to select a different ship.
