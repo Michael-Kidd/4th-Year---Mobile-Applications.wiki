@@ -20,7 +20,7 @@ The project I received was "Earth Defender", A space shooter that would have a p
 - Players can control using Keyboard.
 - Players can control using Accelerometer from a mobile device.
 - Touch screen controls, Used to fire weapons and change weapons.
-- Players can control using an Xbox Controller.
+- Players can control using an XBOX Controller.
 
 #### Death Conditions
 - Players start with 3 lives.
@@ -42,13 +42,13 @@ The project I received was "Earth Defender", A space shooter that would have a p
 - Enemies can fire at different Rates.
 
 #### Winning Conditions
-- The player wins when they have completed the final level (Level 3)
-
+- The player wins when they have completed the final level (Level 3).
 
 ## Conditions for the project in General
 The following are the conditions for the project that did not already exist in the customers conditions.
 
 ## Conditions that were changed to enhance Gameplay or user experience
 
+
 #### Level Conditions
-- Instead of the player only being able to move 75% of the screen, the player can move 
+- Instead of the player only being able to move 75% of the screen, the player can move.
