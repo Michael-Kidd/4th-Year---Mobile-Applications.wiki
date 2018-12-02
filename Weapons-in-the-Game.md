@@ -1,1 +1,5 @@
-# Weapon Conditions
+# Player Weapons
+----
+
+# Enemy Weapons
+----
