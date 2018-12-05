@@ -1,4 +1,3 @@
-
 # Project Requirements
 -----
 
@@ -49,6 +48,10 @@ The following are the conditions for the project that did not already exist in t
 
 ## Conditions that were changed to enhance Gameplay or user experience
 
+The following conditions were discussed and changed between myself and my customer.
 
 #### Level Conditions
-- Instead of the player only being able to move 75% of the screen, the player can move.
+- Instead of the player only being able to move 75% of the screen, the player can move 100% of the screen allowing the player to safely move behind the enemy.
+
+#### Controller Conditions
+- Accelerometer removed from the controller options as the controls felt completely unnatural and did not add value to the gameplay.
