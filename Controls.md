@@ -12,6 +12,8 @@
 
 **Left Analog Stick:** Up, Down, Left and Right
 
+The controls for the controller were chosen in this fashion, instead of changing weapons with the bumpers and shooting with the trigger buttons, for a few reasons. One because it resembled the original arcade and early console shooters more closely than it does the shooters available today. Also these were the controls designed in the design document. This would also allow for different controllers to be used, in some cases the controllers may not have analog triggers. 
+
 ### Accelerometer Controls
 -----
 
