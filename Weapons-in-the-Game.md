@@ -8,7 +8,7 @@ The Player has two weapon type, they have Phasers that are fired two at a time. 
 #### Torpedoes
 The Player can unlock torpedoes by spending the points they have gained from the levels, once unlocked the torpedos have twice the damage of a single beam. The player can switch between phasers and torpedos as they see fit, for smaller targets torpedoes may be a better weapon of choice as it will be more likely to hit as one of the two beams may miss a small target. When the player selects Torpedo as a weapon type, the player sees the following icon: 
 
-![](https://raw.githubusercontent.com/Michael-Kidd/4th-Year---Mobile-Applications/master/Project/EarthDefender/Assets/Icons/torpedo.png =250x)
+![](https://raw.githubusercontent.com/Michael-Kidd/4th-Year---Mobile-Applications/master/Project/EarthDefender/Assets/Icons/torpedo.png=250x)
 
 ### Enemy Weapons
 ----
