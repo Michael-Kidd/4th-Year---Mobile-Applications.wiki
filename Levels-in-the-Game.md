@@ -1,4 +1,4 @@
-# Level Conditions
+# Each Level in the Game
 
 ## Level 1
 ----
