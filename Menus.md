@@ -25,3 +25,9 @@ The transition screen is shown between each level, that allows the player to unl
 When the player either losses all their lives, or completes the game by defeating the final boss, They will see the following screen.
 
 ![](https://raw.githubusercontent.com/Michael-Kidd/4th-Year---Mobile-Applications/master/Documentation/images/Images%20for%20wiki/EndGame.PNG)
+
+## Pause Menu
+----
+When the game is paused by pressing the ESC key, the start button on a control. The game will stop and wait for the player to resume the gameplay.
+
+![](https://raw.githubusercontent.com/Michael-Kidd/4th-Year---Mobile-Applications/master/Documentation/images/Images%20for%20wiki/pause.PNG)
