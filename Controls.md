@@ -17,14 +17,17 @@
 
 ![](https://raw.githubusercontent.com/Michael-Kidd/4th-Year---Mobile-Applications/master/Documentation/images/Images%20for%20wiki/tablet.png)
 
-The player can control the ship, Up, Down, Left and Right by moving the device. See touch controls to learn how to shoot and Alter Weapons.
+The player could control the ship, Up, Down, Left and Right by moving the device. See touch controls to learn how to shoot and Alter Weapons. These controls did not help the user experience, so I removed them and opted to not include them.
+
+Originally I had placed a control for the Accelerometer to control the ship, but the controls were very uncomfortable and made it difficult to play the game in a useful or enjoyable manner.
 
 ### Touch Screen Controls
 -----
 
 ![](https://raw.githubusercontent.com/Michael-Kidd/4th-Year---Mobile-Applications/master/Documentation/images/Images%20for%20wiki/touchscreen.jpg)
 
-The player can tab on the screen to fire, Can swipe to move the ship using their finger. To change Weapons the player can tap the screen with two fingers.
+The player can tap on the screen to fire, Can move the ship by placing their finger on the ship and moving it. To change Weapons the player can tap the screen with two fingers. These controls were chosen because they are intuitive 
+and easy to understand. 
 
 
 ### Keyboard Controls
@@ -43,3 +46,5 @@ To fire the player uses the **Space Bar**. <br/>
 To change the weapon being used the player uses the **CTRL** Key.
 
 The player can use the **ESC** to pause and show the Pause menu.
+
+These controls were chosen because it allows the to be played by a left handed or right handed player and the controls used are very common among other games, meaning it would be more natural for a gamer to pick up the controls. 
