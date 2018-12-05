@@ -19,7 +19,7 @@
 
 The player could control the ship, Up, Down, Left and Right by moving the device. See touch controls to learn how to shoot and Alter Weapons. These controls did not help the user experience, so I removed them and opted to not include them.
 
-Originally I had placed a control for the Accelerometer to control the ship, but the controls were very uncomfortable and made it difficult to play the game in a useful or enjoyable manner.
+Originally I had placed a control for the Accelerometer to control the ship, but the controls were very uncomfortable and made it difficult to play the game in a useful or enjoyable manner. Part of the issue was that tapping on the screen to fire or change weapons while tilting the device made it hard to play but also meant the user was not able to see the screen during gameplay.
 
 ### Touch Screen Controls
 -----
